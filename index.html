@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Knit Calculator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="decoration decor-watch"><img src="./assets/pocket-watch.png" alt=""></div>
+
+  <main class="page">
+    <header class="heading">
+      <h1>Cozy Christmas</h1>
+    </header>
+
+    <section class="calculator">
+      <div class="calculator-inner">
+        <div class="display">
+          <p id="history" aria-live="polite"></p>
+          <h2 id="result" aria-live="polite">0</h2>
+        </div>
+
+        <div class="buttons">
+          <button class="utility" id="clear" type="button">AC</button>
+          <button class="utility" id="delete" type="button">DEL</button>
+          <button class="utility" data-operation="%" type="button">%</button>
+          <button class="operator" data-operation="/" type="button">÷</button>
+
+          <button data-number="7" type="button">7</button>
+          <button data-number="8" type="button">8</button>
+          <button data-number="9" type="button">9</button>
+          <button class="operator" data-operation="*" type="button">×</button>
+
+          <button data-number="4" type="button">4</button>
+          <button data-number="5" type="button">5</button>
+          <button data-number="6" type="button">6</button>
+          <button class="operator" data-operation="-" type="button">−</button>
+
+          <button data-number="1" type="button">1</button>
+          <button data-number="2" type="button">2</button>
+          <button data-number="3" type="button">3</button>
+          <button class="operator" data-operation="+" type="button">+</button>
+
+          <button class="zero" data-number="0" type="button">0</button>
+          <button id="dot" type="button">.</button>
+          <button class="equal" id="equal" type="button">=</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
